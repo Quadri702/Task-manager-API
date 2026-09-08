@@ -12,7 +12,7 @@ Built with **Node.js, Express and MongoDB**. The API allows authenticated users 
 * Role-based authorization
 * Create, read, update and delete tasks
 * Filter tasks by status and priority
-* Sort tasks
+* Sort task
 * Limit returned fields
 * Pagination
 * MongoDB database integration
